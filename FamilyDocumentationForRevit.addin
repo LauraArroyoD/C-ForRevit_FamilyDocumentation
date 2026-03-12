@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Text>Command FamilyDocumentationForRevit</Text>
+    <Description>Some description for FamilyDocumentationForRevit</Description>
+    <Assembly>FamilyDocumentationForRevit.dll</Assembly>
+    <FullClassName>FamilyDocumentationForRevit.Command</FullClassName>
+    <ClientId>12d94432-6077-4a74-af9c-094da569470a</ClientId>
+    <VendorId>com.typepad.thebuildingcoder</VendorId>
+    <VendorDescription>The Building Coder, http://thebuildingcoder.typepad.com</VendorDescription>
+  </AddIn>
+  <AddIn Type="Application">
+    <Name>Application FamilyDocumentationForRevit</Name>
+    <Assembly>FamilyDocumentationForRevit.dll</Assembly>
+    <FullClassName>FamilyDocumentationForRevit.App</FullClassName>
+    <ClientId>d287d756-9857-434c-b7ca-187f9cc59acb</ClientId>
+    <VendorId>com.typepad.thebuildingcoder</VendorId>
+    <VendorDescription>The Building Coder, http://thebuildingcoder.typepad.com</VendorDescription>
+  </AddIn>
+</RevitAddIns>

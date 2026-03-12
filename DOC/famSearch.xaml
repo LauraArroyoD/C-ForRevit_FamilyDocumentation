@@ -1,0 +1,31 @@
+﻿<Window x:Class="FamilyDocumentationForRevit.DOC.famSearch"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FamilyDocumentationForRevit.DOC"
+        mc:Ignorable="d"
+        Title="famSearch" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="34*"/>
+            <RowDefinition Height="111*"/>
+        </Grid.RowDefinitions>
+        <GroupBox Header="Views" Margin="570,37,37,80" Grid.RowSpan="2" FontSize="16"/>
+        <GroupBox x:Name="TypesGBox" Header="Types" Margin="269,37,235,80" Grid.RowSpan="2" FontSize="16"/>
+        <GroupBox x:Name="GBox1" Header="Families" Margin="38,37,536,80" Grid.RowSpan="2" FontSize="16"/>
+        <Label Content="Search for a family to document: " HorizontalAlignment="Left" Margin="43,67,0,0" VerticalAlignment="Top" Width="190"/>
+        <Button Content="Continue&#xA;" HorizontalAlignment="Left" Margin="38,265,0,0" VerticalAlignment="Top" Height="28" Width="86" Click="Button_Click" Grid.Row="1" FontSize="14"/>
+        <Button Content="Cancel" HorizontalAlignment="Left" Margin="673,265,0,0" VerticalAlignment="Top" Height="28" Width="90" Click="Button_Click_1" Grid.Row="1" FontSize="14"/>
+        <ComboBox x:Name="CBoxFamilies" Margin="47,4,600,0" VerticalAlignment="Top" SelectionChanged="ComboBox_SelectionChanged" Grid.Row="1"/>
+        <ListBox x:Name="LBoxTypes" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="278,0,246,90" SelectionChanged="ListBox_SelectionChanged" SelectionMode="Multiple" Grid.Row="1"/>
+        <Label Content="Select types to document" HorizontalAlignment="Left" Margin="278,67,0,0" VerticalAlignment="Top"/>
+        <CheckBox x:Name="EE" Content="External Elevations" HorizontalAlignment="Left" Margin="582,50,0,0" Grid.Row="1" VerticalAlignment="Top" Checked="EE_Checked" IsChecked="False"/>
+        <CheckBox x:Name="IE" Content="Internal Elevations" HorizontalAlignment="Left" Margin="582,75,0,0" Grid.Row="1" VerticalAlignment="Top" Checked="IE_Checked"/>
+        <CheckBox x:Name="ISO" Content="Isometric" HorizontalAlignment="Left" Margin="582,100,0,0" Grid.Row="1" VerticalAlignment="Top" Checked="ISO_Checked"/>
+        <Label Content="Select views to create" HorizontalAlignment="Left" Margin="578,67,0,0" VerticalAlignment="Top"/>
+        <CheckBox x:Name="CP" HorizontalAlignment="Left" Margin="582,25,0,0" Grid.Row="1" VerticalAlignment="Top" Checked="CP_Checked" Content="Ceiling Plan"/>
+        <CheckBox x:Name="FP" HorizontalAlignment="Left" Margin="582,0,0,0" Grid.Row="1" VerticalAlignment="Top" Checked="FP_Checked" Content="Floorplan"/>
+
+    </Grid>
+</Window>
